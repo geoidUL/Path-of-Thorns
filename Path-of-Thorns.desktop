@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Path of Thorns
+Comment=2D shadow parkour & boss rush platformer (40 levels + King of Thorns)
+Exec=python3 -c "import os,sys,urllib.parse;p=sys.argv[1];p=urllib.parse.unquote(urllib.parse.urlparse(p).path) if p.startswith('file:') else p;d=os.path.dirname(os.path.abspath(p));os.execv(sys.executable,[sys.executable,os.path.join(d,'path_of_thorns.py')])" %k
+Icon=path-of-thorns
+Terminal=false
+Categories=Game;ActionGame;
+StartupNotify=true
+StartupWMClass=io.github.geoidul.pathofthorns
+Keywords=game;platformer;parkour;metroidvania;thorns;
